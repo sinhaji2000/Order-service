@@ -13,7 +13,7 @@ import lombok.Setter;
 public class OrderRequestDTO {
 
 
-    private Long UserId;
+    private Long userId;
     private List<OrderItemDTO>items ;
 
 

@@ -12,7 +12,7 @@ import lombok.Setter;
 @NoArgsConstructor
 public class OrderItemDTO {
 
-    private Long ProductId;
-    private int Quantity;
+    private Long productId;
+    private Integer quantity;
 
 }

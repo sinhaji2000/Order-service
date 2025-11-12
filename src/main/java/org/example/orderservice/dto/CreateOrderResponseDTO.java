@@ -1,17 +1,16 @@
 package org.example.orderservice.dto;
 
 
-import lombok.AllArgsConstructor;
-import lombok.Getter;
-import lombok.NoArgsConstructor;
-import lombok.Setter;
+import lombok.*;
+import org.example.orderservice.enums.OrderStatus;
 
 @Getter
 @Setter
 @AllArgsConstructor
 @NoArgsConstructor
+@Builder
 public class CreateOrderResponseDTO {
 
-    private Long OrderId;
+    private Long orderId;
     private OrderStatus status ;
 }
