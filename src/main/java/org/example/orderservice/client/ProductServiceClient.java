@@ -10,9 +10,9 @@ import org.springframework.web.client.RestTemplate;
 @Component
 public class ProductServiceClient {
 
-    private final RestTemplateBuilder restTemplateBuilder;
-    public ProductServiceClient(RestTemplateBuilder restTemplateBuilder) {
-        this.restTemplateBuilder = restTemplateBuilder;
+    private final RestTemplate restTemplate;
+    public ProductServiceClient(RestTemplate restTemplate) {
+        this.restTemplate = restTemplate;
     }
 
     public ProductDTO getProductById(Long id){
@@ -21,8 +21,8 @@ public class ProductServiceClient {
             throw new IllegalArgumentException("Product id is null when calling ProductServiceClient.getProductById");
         }
 
-        RestTemplate restTemplate = restTemplateBuilder.build();
-        String url = "http://localhost:3000/api/products/" + id;
+
+        String url = "http://ECOM/api/products/" + id;
 
 
         ResponseEntity<ProductDTO> responseEntity = restTemplate.getForEntity(url, ProductDTO.class);

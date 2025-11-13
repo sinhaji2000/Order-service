@@ -9,10 +9,10 @@ public class OrderItemMapper {
     public static OrderItem OrderItemRequestDTOtoOrderItemEntity(OrderItemDTO itemDTO , Order order , double pricePerUnit , double totalPrice){
 
             return OrderItem.builder()
-                    .ProductId(itemDTO.getProductId())
-                    .Quantity(itemDTO.getQuantity())
-                    .PricePerUnit(pricePerUnit)
-                    .TotalPrice(totalPrice)
+                    .productId(itemDTO.getProductId())
+                    .quantity(itemDTO.getQuantity())
+                    .pricePerUnit(pricePerUnit)
+                    .totalPrice(totalPrice)
                     .order(order)
                     .build();
     }

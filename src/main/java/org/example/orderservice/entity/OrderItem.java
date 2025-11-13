@@ -16,11 +16,11 @@ import lombok.*;
 @Table(name="orderItems")
 public class OrderItem extends BaseEntity{
 
-    private Long ProductId;
-    private int Quantity;
-    private double PricePerUnit ;
+    private Long productId;
+    private int quantity;
+    private double pricePerUnit ;
 
-    private double TotalPrice;
+    private double totalPrice;
 
     @ManyToOne
     @JoinColumn(name="order_id")
